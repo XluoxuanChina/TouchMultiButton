@@ -1,0 +1,104 @@
+# TouchMultiButton
+
+<div align="center">
+  <img width="500" height="500" alt="Button Logo" src="https://github.com/user-attachments/assets/c303ff66-61b1-4eca-a668-2f9b90ae1de6" />
+</div>
+
+<br>
+
+一个基于 **PyQt5** 开发的多功能触摸按钮应用，核心支持自定义快捷键配置与可拖拽按钮布局，满足个性化操作与界面排版需求。
+
+---
+
+## 📸 应用截图
+
+### 核心功能展示（纵向排列）
+| 截图展示1 |
+| :---: |
+| ![image7](https://github.com/user-attachments/assets/0175fcfd-7146-440e-a028-6c1d0b175cb5) |
+| 截图展示2 |
+| :---: |
+| ![Snipaste_2025-12-24_17-41-03](https://github.com/user-attachments/assets/6d8c9c17-51e6-45f7-9070-387a37ef52a2) |
+| 截图展示3 |
+| :---: |
+| ![Snipaste_2025-12-24_17-43-23](https://github.com/user-attachments/assets/09d35f97-8cf7-4beb-bbd4-7d6e757f8077) |
+
+### 补充功能展示（横向排列）
+| 截图展示4 | 截图展示5 |
+| :---: | :---: |
+| <img width="461" height="314" alt="Snipaste_2025-12-24_17-48-41" src="https://github.com/user-attachments/assets/3c15606f-9e5d-49b4-a00d-8610672657df" /> | ![Snipaste_2025-12-24_17-58-03](https://github.com/user-attachments/assets/e16a5956-64b2-422a-9920-7946f43bca9b) |
+
+---
+
+## ✨ 功能特性
+- 🎯 **可拖拽按钮**：按钮可以在屏幕上自由拖动定位
+- ⌨️ **自定义快捷键**：每个按钮可以绑定不同的键盘快捷键
+- ⚙️ **多配置支持**：支持多个配置文件，方便不同场景使用
+- 🖥️ **系统托盘**：应用常驻系统托盘，不占用任务栏
+- 🔒 **位置锁定**：支持锁定按钮位置防止误操作
+
+## 项目结构
+
+```
+TouchMultiButton/
+├── main.py              # 主程序入口
+├── button.py            # 可拖拽按钮实现
+├── settings_window.py   # 设置窗口界面
+├── config/              # 配置文件目录
+│   ├── preferences.json # 用户偏好设置
+│   └── *.json          # 各种场景配置
+├── TouchMultiButton.ico # 应用图标
+└── README.md           # 项目说明
+```
+
+## 安装依赖
+
+```bash
+pip install PyQt5 keyboard
+```
+
+## 使用方法
+
+1. 运行 `main.py` 启动应用
+2. 应用会出现在系统托盘中
+3. 右键点击托盘图标选择"管理按钮"进行配置
+4. 可以创建多个配置文件，在不同场景间切换
+
+## 配置说明
+
+配置文件采用JSON格式，包含按钮的位置、大小、快捷键等信息：
+
+```json
+{
+  "buttons": [
+    {
+      "id": "button1",
+      "text": "按钮1", 
+      "shortcut": "ctrl+a",
+      "x": 100,
+      "y": 200,
+      "width": 80,
+      "height": 40,
+      "position_lock": false
+    }
+  ]
+}
+```
+
+## 快捷键语法
+
+支持标准的键盘快捷键语法：
+- 单键：`a`, `enter`, `space`
+- 组合键：`ctrl+c`, `alt+f4`, `shift+tab`
+- 多键组合：`ctrl+shift+esc`
+
+## 开发说明
+
+- 使用PyQt5进行GUI开发
+- 使用keyboard库模拟键盘输入
+- 支持打包为可执行文件
+
+## 许可证
+
+MIT License"# TouchMultiButton" 
+"# TouchMultiButton" 
